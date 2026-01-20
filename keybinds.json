@@ -1,0 +1,23 @@
+{
+  "controller_id": 0,
+  "poll_interval_ms": 16,
+  "buttons": {
+    "a": "left_click",
+    "b": "space",
+    "x": "right_click",
+    "y": "escape",
+    "lb": "f_cycle_prev",
+    "rb": "f_cycle_next",
+    "start": "enter",
+    "back": "tab",
+    "dpad_up": "1",
+    "dpad_down": "2",
+    "dpad_left": "3",
+    "dpad_right": "4"
+  },
+  "mouse": {
+    "stick": "left",
+    "sensitivity": 17,
+    "deadzone": 5000
+  }
+}
